@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1369550F-E6FB-44C0-B860-19D8499B7CB4}|NotificationService.Tests\\NotificationService.Tests.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\notificationservice.tests\\orderprocessortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1369550F-E6FB-44C0-B860-19D8499B7CB4}|NotificationService.Tests\\NotificationService.Tests.csproj|solutionrelative:notificationservice.tests\\orderprocessortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1369550F-E6FB-44C0-B860-19D8499B7CB4}|NotificationService.Tests\\NotificationService.Tests.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\notificationservice.tests\\mocknotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1369550F-E6FB-44C0-B860-19D8499B7CB4}|NotificationService.Tests\\NotificationService.Tests.csproj|solutionrelative:notificationservice.tests\\mocknotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\pushchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\pushchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\smschannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\smschannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\emailchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\emailchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|e:\\new folder\\beykoz3\\yazilimmimari\\dependencyinversionodev\\dependencyinversionodev\\inotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C1E685-A17D-40A0-9DB2-24A4CC7A4D8B}|DependencyInversionOdev\\DependencyInversionOdev.csproj|solutionrelative:dependencyinversionodev\\inotificationchannel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\Order.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\Order.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\Order.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:00:36.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderProcessor.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\OrderProcessor.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\OrderProcessor.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\OrderProcessor.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\OrderProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:00:55.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\Program.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\Program.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:54:28.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MockNotificationChannel.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\NotificationService.Tests\\MockNotificationChannel.cs",
+              "RelativeDocumentMoniker": "NotificationService.Tests\\MockNotificationChannel.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\NotificationService.Tests\\MockNotificationChannel.cs",
+              "RelativeToolTip": "NotificationService.Tests\\MockNotificationChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:01:42.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderProcessorTests.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\NotificationService.Tests\\OrderProcessorTests.cs",
+              "RelativeDocumentMoniker": "NotificationService.Tests\\OrderProcessorTests.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\NotificationService.Tests\\OrderProcessorTests.cs",
+              "RelativeToolTip": "NotificationService.Tests\\OrderProcessorTests.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:02:07.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PushChannel.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\PushChannel.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\PushChannel.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\PushChannel.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\PushChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:00:15.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SmsChannel.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\SmsChannel.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\SmsChannel.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\SmsChannel.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\SmsChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:59:53.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailChannel.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\EmailChannel.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\EmailChannel.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\EmailChannel.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\EmailChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:59:33.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "INotificationChannel.cs",
+              "DocumentMoniker": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\INotificationChannel.cs",
+              "RelativeDocumentMoniker": "DependencyInversionOdev\\INotificationChannel.cs",
+              "ToolTip": "E:\\New folder\\Beykoz3\\YazilimMimari\\DependencyInversionOdev\\DependencyInversionOdev\\INotificationChannel.cs",
+              "RelativeToolTip": "DependencyInversionOdev\\INotificationChannel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T10:58:37.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

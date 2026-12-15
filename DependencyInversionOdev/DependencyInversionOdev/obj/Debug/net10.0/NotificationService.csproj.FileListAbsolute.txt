@@ -1,0 +1,14 @@
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\bin\Debug\net10.0\NotificationService.exe
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\bin\Debug\net10.0\NotificationService.deps.json
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\bin\Debug\net10.0\NotificationService.runtimeconfig.json
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\bin\Debug\net10.0\NotificationService.dll
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\bin\Debug\net10.0\NotificationService.pdb
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.GeneratedMSBuildEditorConfig.editorconfig
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.AssemblyInfoInputs.cache
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.AssemblyInfo.cs
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.csproj.CoreCompileInputs.cache
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.dll
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\refint\NotificationService.dll
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.pdb
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\NotificationService.genruntimeconfig.cache
+E:\New folder\Beykoz3\YazilimMimari\DependencyInversionOdev\DependencyInversionOdev\obj\Debug\net10.0\ref\NotificationService.dll
